@@ -4,6 +4,14 @@ All notable changes to `@scanii/core` are documented here. Versions follow [SemV
 
 ## [Unreleased]
 
+## [1.5.2] — 2026-12-18
+
+### Security
+
+- `cross-spawn` is updated from 7.0.6 to 7.1.1 for CVE-2026-137197,
+  CVE-2026-137198, CVE-2026-137199
+  ([#17](https://github.com/scanii/scanii-node/pull/17)).
+
 ## [1.5.1] — 2026-11-21
 
 ### Changed
